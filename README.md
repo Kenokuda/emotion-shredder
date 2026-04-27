@@ -1,5 +1,7 @@
 # 🗑️ Emotion Shredder (感情のゴミ箱)
 
+[🇩🇪 Auf Deutsch lesen (German)](README.de.md)
+
 日々のストレスや嫌な出来事、ネガティブな感情を「書いて、丸めて、捨てる」ためのシンプルなWebアプリケーションです。書いた内容はどこにも保存されず、ボタンを押した瞬間にアニメーションと共にメモリ上から完全に消去されます。
 
 🌍 **[Live Demo を試す](https://Kenokuda.github.io/emotion-shredder/)**
